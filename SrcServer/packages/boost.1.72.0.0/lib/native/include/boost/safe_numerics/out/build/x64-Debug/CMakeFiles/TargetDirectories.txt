@@ -1,0 +1,6 @@
+D:/SourceClientes/Source Japa/source/SrcServer/packages/boost.1.72.0.0/lib/native/include/boost/safe_numerics/out/build/x64-Debug/CMakeFiles/safe_numerics.dir
+D:/SourceClientes/Source Japa/source/SrcServer/packages/boost.1.72.0.0/lib/native/include/boost/safe_numerics/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+D:/SourceClientes/Source Japa/source/SrcServer/packages/boost.1.72.0.0/lib/native/include/boost/safe_numerics/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+D:/SourceClientes/Source Japa/source/SrcServer/packages/boost.1.72.0.0/lib/native/include/boost/safe_numerics/out/build/x64-Debug/concept/CMakeFiles/edit_cache.dir
+D:/SourceClientes/Source Japa/source/SrcServer/packages/boost.1.72.0.0/lib/native/include/boost/safe_numerics/out/build/x64-Debug/concept/CMakeFiles/concepts.dir
+D:/SourceClientes/Source Japa/source/SrcServer/packages/boost.1.72.0.0/lib/native/include/boost/safe_numerics/out/build/x64-Debug/concept/CMakeFiles/rebuild_cache.dir

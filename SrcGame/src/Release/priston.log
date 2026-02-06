@@ -1,0 +1,29 @@
+﻿  cBattleArenaHandler.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\cQuestWindow.h(7,14): warning C4099: 'smCHAR': nome de tipo visto primeiro usando 'class', agora visto usando 'struct'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\playmain.h(7): message : consulte a declaração de 'smCHAR'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\cBattleArenaHandler.cpp(235,75): warning C4305: 'argumento': truncamento de 'double' para 'float'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\cBattleArenaHandler.cpp(237,77): warning C4305: 'argumento': truncamento de 'double' para 'float'
+Lua.lib(lapi.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lapi.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lcode.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lcode.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(ldebug.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(ldebug.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(ldo.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(ldo.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(ldump.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(ldump.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lfunc.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lfunc.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lgc.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lgc.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(llex.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(llex.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lmem.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lmem.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lobject.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lobject.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lopcodes.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lopcodes.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lparser.obj) : warning LNK4099: PDB '' não foi encontrado 'Lua.lib(lparser.obj)' ou no ''; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lstate.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lstate.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lstring.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lstring.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(ltable.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(ltable.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(ltm.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(ltm.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lundump.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lundump.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lvm.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lvm.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+Lua.lib(lzio.obj) : warning LNK4099: PDB 'Lua.pdb' não foi encontrado 'Lua.lib(lzio.obj)' ou no 'C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Lua.pdb'; vinculando objeto quando quando sem nenhuma informação de depuração
+  priston.vcxproj -> C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\game\Game.exe
+  Microsoft Windows [versão 10.0.19045.6456]
+  (c) Microsoft Corporation. Todos os direitos reservados.
+  
+  C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src>

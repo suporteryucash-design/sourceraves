@@ -1,0 +1,390 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(499,5): warning MSB8004: o diretório Output não termina com uma barra à direita. Essa instância de compilação adicionará a barra conforme necessário para permitir a avaliação adequada do Diretório Output.
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(1091,5): warning MSB8027: Dois ou mais arquivos com o nome UICheckBox.cpp produzirão saídas para o mesmo local. Isso pode levar a um resultado de compilação incorreto. Os arquivos envolvidos são NewEngine\Components\UICheckBox.cpp, UICheckbox.cpp.
+  Log.cpp
+  MD5.cpp
+  MD5Wrapper.cpp
+  ActionGame.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Alerta.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  AntiCheat.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\AntiCheat\AntiCheat.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Language\\language.h': No such file or directory
+  AreaServer.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  avictrl.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smLib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CBattleEventsWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CHellsGateHandler.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  BellatraFontEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CAutoCamera.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cBattleArenaHandler.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cBossTarget.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cChangeClass.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cChangeItem.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cChangeNick.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cDistribuidorWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  character.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  checkdll.cpp
+  Gerando Código...
+  Compilando...
+  cHellsGate.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CKillHandler.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CLootHandler.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CManufactureWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cMixGuide.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CoinShop.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CoinShop_Diamond.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CoinShop_T.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  ConfirmationBox.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\ConfirmationBox\ConfirmationBox.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'SinBaram\\sinLinkHeader.h': No such file or directory
+  cPartyWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cPostBoxWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cQuestWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cracker.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CRelicWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cRemoveSkinsWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cRestaureWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cReviewSkinWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CRollWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cSettingsWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cSkinChanger.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  cSorteio.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  cTarget.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  CurseFilter.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(100,18): warning C4477: 'fprintf': a cadeia de formato '%d' requer um argumento do tipo 'int', mas um argumento variadic 2 tem o tipo '__int64'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(100,18): message : considere usar '%lld' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(100,18): message : considere usar '%Id' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(100,18): message : considere usar '%I64d' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(142,18): warning C4477: 'fprintf': a cadeia de formato '%d' requer um argumento do tipo 'int', mas um argumento variadic 2 tem o tipo '__int64'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(142,18): message : considere usar '%lld' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(142,18): message : considere usar '%Id' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(142,18): message : considere usar '%I64d' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(179,18): warning C4477: 'fprintf': a cadeia de formato '%d' requer um argumento do tipo 'int', mas um argumento variadic 2 tem o tipo '__int64'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(179,18): message : considere usar '%lld' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(179,18): message : considere usar '%Id' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(179,18): message : considere usar '%I64d' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(215,18): warning C4477: 'fprintf': a cadeia de formato '%d' requer um argumento do tipo 'int', mas um argumento variadic 2 tem o tipo '__int64'
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(215,18): message : considere usar '%lld' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(215,18): message : considere usar '%Id' na cadeia de formato
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\CurseFilter.cpp(215,18): message : considere usar '%I64d' na cadeia de formato
+  Damage.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Drawsub.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  WinDump.cpp
+  effectsnd.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  field.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  fileread.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  FontImage.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Font.cpp
+  newFont.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Font\newFont.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'sinbaram\sinLinkHeader.h': No such file or directory
+  FullZoomMap.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  smwsock.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\GameSocket\smwsock.cpp(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'nettype.h': No such file or directory
+  socket.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\GameSocket\socket.cpp(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/CMutex.h': No such file or directory
+  SocketGame.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\GameSocket\SocketGame.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'GameSocket/SocketGame.h': No such file or directory
+  AssaParticle.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\SinBaram\SinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoAnimData.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  hoAssaParticleEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\hoAssaParticleEffect.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'SinBaram\\SinLinkHeader.h': No such file or directory
+  HoEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoEffect.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'HoBaram\\HoLinkHeader.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  HoLinkHeader.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'SinBaram\\SinLinkHeader.h': No such file or directory
+  HoLogic.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoLogin.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLogin.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'sinbaram\\SinLinkHeader.h': No such file or directory
+  HoMinMax.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoNewParticle.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoNewParticleMgr.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoOpening.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoOpening.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'sinbaram\\SinLinkHeader.h': No such file or directory
+  HoParticle.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoParty.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoParty.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'sinbaram\\SinLinkHeader.h': No such file or directory
+  HoPhysics.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoSky.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoLinkHeader.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HoTextFile.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\HoTextFile.cpp(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Language\\language.h': No such file or directory
+  LowLevelPetSystem.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\LowLevelPetSystem.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'SinBaram\\SinLinkHeader.h': No such file or directory
+  HoEffectController.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  HoEffectMain.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  HoEffectManager.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  HoEffectModel.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  HoEffectResMgr.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  HoEffectUtil.cpp
+  HoEffectView.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  HoNewEffectFunction.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  COLOR3.CPP
+  COLOR4.CPP
+  MATRIX4.CPP
+  POINT3.CPP
+  PiScript.cpp
+  PiScriptLuaCommand.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  PCBangPetSystem.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\HoBaram\PCBangPetSystem.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'SinBaram\\SinLinkHeader.h': No such file or directory
+  Hook.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Hook\Hook.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'drawsub.h': No such file or directory
+  Ime.cpp
+  JOBS.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Keyboard.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Keyboard\Keyboard.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/Macros.h': No such file or directory
+  jts.cpp
+  Login.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Login\Login.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smPacket.h': No such file or directory
+  LoteriaCoins.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  makeshadow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Mouse.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Mouse\Mouse.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/Geometry.h': No such file or directory
+  netplay.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  UIAnimation.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIAnimation.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'UIElement.h': No such file or directory
+  UIBitmapFont.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIBitmapFont.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'UIImage.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  UIButtonDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIImageDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/String.h': No such file or directory
+  UIChargeBar.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UICheckBox.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIComboBox.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIImageDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/String.h': No such file or directory
+  UICounter.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIImageDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/String.h': No such file or directory
+  UIDropdownMenuDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIElementDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIEventDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIFontDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIFontDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'NewEngine/DirectX/DX.h': No such file or directory
+  UIGroup.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIImageBox.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIImageDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIImageDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/String.h': No such file or directory
+  UIImageLoaderDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIImageDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/String.h': No such file or directory
+  UIImageRenderDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIImageRenderDX9.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'NewEngine/DirectX/DXEffect.h': No such file or directory
+  UIInputField.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UILine.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UILine.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'UI.h': No such file or directory
+  UIListDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIMessageBallon.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIMessageBallon.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'UIImage.h': No such file or directory
+  UIScrollDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UITextDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  UITextWindow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UITooltip.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIElementDX9.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Mouse/Mouse.h': No such file or directory
+  UIWindowDX9.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\Components\UIWindowDX9.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Keyboard/Keyboard.h': No such file or directory
+  DXColor.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXColor.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXDepthStencilBuffer.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXEffect.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXEffectFactory.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXEffect.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXFont.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXFont.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXGlow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXGlow.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXGraphicEngine.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXGraphicEngine.cpp(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXGraphicsDevice.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXIndexBuffer.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXIndexBuffer.h(4,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXLens.cpp
+  DXLogger.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXLogger.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/String.h': No such file or directory
+  DXMaterial.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXEffect.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXMesh.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXVertexBuffer.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXMeshPart.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXEffect.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXModel.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXVertexBuffer.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXRenderer.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXRenderTarget.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  DXSelectGlow.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXSprite.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXSpriteFactory.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXTerrain.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXVertexBuffer.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXTexture.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXTexture.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Utils/Macros.h': No such file or directory
+  DXTextureFactory.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXRenderTarget.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXVertexBuffer.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXVertexBuffer.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXVertexDeclaration.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\NewEngine\DirectX\DXVertexDeclaration.h(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  DXViewport.cpp
+  HoMessageBox.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Park\HoMessageBox.cpp(1,10): fatal error C1083: Não é possível abrir arquivo incluir: 'sinbaram\\SinLinkHeader.h': No such file or directory
+  Particle.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  pbackground.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  playmain.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  playsub.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Score.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\PvP\Score.cpp(3,10): fatal error C1083: Não é possível abrir arquivo incluir: 'FontImage.h': No such file or directory
+  Rank.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Ranking.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  record.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  Security.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Security\Security.h(5,10): fatal error C1083: Não é possível abrir arquivo incluir: 'MD5\MD5Wrapper.h': No such file or directory
+  ClientFuncPos.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Server\ClientFuncPos.cpp(12,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Resources\resource.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  DllServer.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Server\DllServer.cpp(8,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Resources\resource.h': No such file or directory
+  OnSever.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Server\OnSever.cpp(12,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Resources\\resource.h': No such file or directory
+  PartySever.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Server\PartySever.cpp(13,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Resources\resource.h': No such file or directory
+  svrEventSpawn.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Server\svrEventSpawn.cpp(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'Resources\resource.h': No such file or directory
+  Svr_Damge.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Server\Svr_Damge.cpp(10,10): fatal error C1083: Não é possível abrir arquivo incluir: 'GameSocket/smwsock.h': No such file or directory
+  Settings.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Settings\Settings.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'File\File.h': No such file or directory
+  UI.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\Settings\UI.cpp(2,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smLib3d\smDsx.h': No such file or directory
+  ShowDamage.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\smlib3d\smdsx.h(7,10): fatal error C1083: Não é possível abrir arquivo incluir: 'd3dx9.h': No such file or directory
+  AssaEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  AssaParticle7.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  AssaTestParticle.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  AssaUtil.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HaPremiumItem.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  HaQuest.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sin3D.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinAssaParticle.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinAssaSkillEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinCharStatus.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinEffect.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinEffect2.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  Gerando Código...
+  Compilando...
+  sinEvent.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinHelp.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinHelpPet.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinInterFace.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinInvenTory.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcGame\src\sinbaram\sinLinkHeader.h(11,10): fatal error C1083: Não é possível abrir arquivo incluir: 'smlib3d\\smd3d.h': No such file or directory
+  sinItem.cpp

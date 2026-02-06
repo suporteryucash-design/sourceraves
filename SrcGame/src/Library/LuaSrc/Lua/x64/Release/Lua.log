@@ -1,0 +1,57 @@
+﻿  lapi.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lapi.c(158,28): warning C4244: 'return': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lapi.c(834,43): warning C4244: 'função': conversão de '__int64' para 'int', possível perda de dados
+  lcode.c
+  ldebug.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ldebug.c(110,31): warning C4244: '=': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ldebug.c(519,55): warning C4244: 'função': conversão de '__int64' para 'int', possível perda de dados
+  ldo.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ldo.c(97,1): warning C4244: 'inicializando': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ldo.c(168,35): warning C4244: '=': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ldo.c(187,1): warning C4244: 'inicializando': conversão de '__int64' para 'int', possível perda de dados
+  ldump.c
+  lfunc.c
+  lgc.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lgc.c(235,24): warning C4244: '=': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lgc.c(231,1): warning C4244: 'inicializando': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lgc.c(359,7): warning C4267: 'função': conversão de 'size_t' para 'lu_mem', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lgc.c(403,48): warning C4267: '=': conversão de 'size_t' para 'lu_mem', possível perda de dados
+  llex.c
+  lmem.c
+  lobject.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(147,43): warning C4244: 'função': conversão de '__int64' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(173,25): warning C4267: '=': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(174,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(177,15): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(179,13): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(185,13): warning C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(188,15): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(191,15): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(192,13): warning C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(165,5): warning C4996: 'strncpy': This function or variable may be unsafe. Consider using strncpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(182,1): warning C4267: 'inicializando': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lobject.c(187,9): warning C4996: 'strncat': This function or variable may be unsafe. Consider using strncat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  lopcodes.c
+  lparser.c
+  lstate.c
+  lstring.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lstring.c(92,7): warning C4267: 'função': conversão de 'size_t' para 'lu_mem', possível perda de dados
+  ltable.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ltable.c(108,14): warning C4311: 'conversão de tipo': truncamento de ponteiro de 'void *const ' para 'lu_hash'
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\ltable.c(110,14): warning C4311: 'conversão de tipo': truncamento de ponteiro de 'GCObject *const ' para 'lu_hash'
+  ltests.c
+  ltm.c
+  lundump.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lundump.c(43,1): warning C4267: 'inicializando': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lundump.c(56,18): warning C4267: 'função': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lundump.c(52,1): warning C4267: 'inicializando': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lundump.c(73,20): warning C4267: 'função': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lundump.c(67,1): warning C4267: 'inicializando': conversão de 'size_t' para 'int', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lundump.c(106,18): warning C4267: 'função': conversão de 'size_t' para 'int', possível perda de dados
+  lvm.c
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lvm.c(60,5): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lvm.c(329,40): warning C4267: '+=': conversão de 'size_t' para 'lu_mem', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lvm.c(338,16): warning C4267: '+=': conversão de 'size_t' para 'lu_mem', possível perda de dados
+L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\Lua\lvm.c(745,30): warning C4244: '=': conversão de '__int64' para 'int', possível perda de dados
+  lzio.c
+  Lua.vcxproj -> L:\ProjetosC++\MinhaSource\SrcGame\src\Library\LuaSrc\x64\Release\Lua.lib

@@ -1,0 +1,9 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(499,5): warning MSB8004: o diretório Output não termina com uma barra à direita. Essa instância de compilação adicionará a barra conforme necessário para permitir a avaliação adequada do Diretório Output.
+  OnSever.cpp
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcServer\src\Server\OnSever.cpp(6534,7): warning C4101: 'Dc': variável local não referenciada
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcServer\src\Server\OnSever.cpp(30916,8): warning C4101: 'dwExitCode': variável local não referenciada
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcServer\src\Server\OnSever.cpp(37108,117): warning C4018: '>=': incompatibilidade de signed/unsigned
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcServer\src\Server\OnSever.cpp(37143,98): warning C4018: '>=': incompatibilidade de signed/unsigned
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcServer\src\Server\OnSever.cpp(37165,102): warning C4018: '>=': incompatibilidade de signed/unsigned
+C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\SrcServer\src\Server\OnSever.cpp(37185,44): warning C4146: operador menos unário aplicado a tipo unsigned, resultado permanece unsigned
+  priston.vcxproj -> C:\Users\muril\OneDrive\Área de Trabalho\Nova pasta (5)\bin\server\Servidor.exe

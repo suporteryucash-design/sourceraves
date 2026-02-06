@@ -1,0 +1,720 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="..\..\framework\Log\Log.cpp" />
+    <ClCompile Include="..\..\framework\MD5\MD5.cpp" />
+    <ClCompile Include="..\..\framework\MD5\MD5Wrapper.cpp" />
+    <ClCompile Include="ActionGame.cpp" />
+    <ClCompile Include="AntiCheat\AntiCheat.cpp" />
+    <ClCompile Include="AreaServer.cpp" />
+    <ClCompile Include="avictrl.cpp" />
+    <ClCompile Include="BellatraFontEffect.cpp" />
+    <ClCompile Include="CAutoCamera.cpp" />
+    <ClCompile Include="character.cpp" />
+    <ClCompile Include="checkdll.cpp" />
+    <ClCompile Include="cHellsGate.cpp" />
+    <ClCompile Include="CoinShop.cpp" />
+    <ClCompile Include="ConfirmationBox\ConfirmationBox.cpp" />
+    <ClCompile Include="cPartyWindow.cpp" />
+    <ClCompile Include="cQuestWindow.cpp" />
+    <ClCompile Include="cracker.cpp" />
+    <ClCompile Include="cRestaureWindow.cpp" />
+    <ClCompile Include="CurseFilter.cpp" />
+    <ClCompile Include="Damage.cpp" />
+    <ClCompile Include="Drawsub.cpp" />
+    <ClCompile Include="Dump\WinDump.cpp" />
+    <ClCompile Include="effectsnd.cpp" />
+    <ClCompile Include="field.cpp" />
+    <ClCompile Include="fileread.cpp" />
+    <ClCompile Include="FontImage.cpp" />
+    <ClCompile Include="Font\Font.cpp" />
+    <ClCompile Include="Font\newFont.cpp" />
+    <ClCompile Include="FullZoomMap.cpp" />
+    <ClCompile Include="HoBaram\AssaParticle.cpp" />
+    <ClCompile Include="HoBaram\HoAnimData.cpp" />
+    <ClCompile Include="HoBaram\hoAssaParticleEffect.cpp" />
+    <ClCompile Include="HoBaram\HoEffect.cpp" />
+    <ClCompile Include="HoBaram\HoLinkHeader.cpp" />
+    <ClCompile Include="HoBaram\HoLogic.cpp" />
+    <ClCompile Include="HoBaram\HoLogin.cpp" />
+    <ClCompile Include="HoBaram\HoMinMax.cpp" />
+    <ClCompile Include="HoBaram\HoNewParticle.cpp" />
+    <ClCompile Include="HoBaram\HoNewParticleMgr.cpp" />
+    <ClCompile Include="HoBaram\HoOpening.cpp" />
+    <ClCompile Include="HoBaram\HoParticle.cpp" />
+    <ClCompile Include="HoBaram\HoParty.cpp" />
+    <ClCompile Include="HoBaram\HoPhysics.cpp" />
+    <ClCompile Include="HoBaram\HoSky.cpp" />
+    <ClCompile Include="HoBaram\HoTextFile.cpp" />
+    <ClCompile Include="HoBaram\LowLevelPetSystem.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectController.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectMain.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectManager.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectModel.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectResMgr.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectUtil.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoEffectView.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\HoNewEffectFunction.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\math\COLOR3.CPP" />
+    <ClCompile Include="HoBaram\NewEffect\math\COLOR4.CPP" />
+    <ClCompile Include="HoBaram\NewEffect\math\MATRIX4.CPP" />
+    <ClCompile Include="HoBaram\NewEffect\math\POINT3.CPP" />
+    <ClCompile Include="HoBaram\NewEffect\Script\PiScript.cpp" />
+    <ClCompile Include="HoBaram\NewEffect\Script\PiScriptLuaCommand.cpp" />
+    <ClCompile Include="HoBaram\PCBangPetSystem.cpp" />
+    <ClCompile Include="Hook\Hook.cpp" />
+    <ClCompile Include="Ime.cpp" />
+    <ClCompile Include="Language\jts.cpp" />
+    <ClCompile Include="Login\Login.cpp" />
+    <ClCompile Include="makeshadow.cpp" />
+    <ClCompile Include="netplay.cpp" />
+    <ClCompile Include="Park\HoMessageBox.cpp" />
+    <ClCompile Include="Particle.cpp" />
+    <ClCompile Include="pbackground.cpp" />
+    <ClCompile Include="playmain.cpp" />
+    <ClCompile Include="playsub.cpp" />
+    <ClCompile Include="PvP\Score.cpp" />
+    <ClCompile Include="record.cpp" />
+    <ClCompile Include="Security\Security.cpp" />
+    <ClCompile Include="Server\ClientFuncPos.cpp" />
+    <ClCompile Include="Server\DllServer.cpp" />
+    <ClCompile Include="Server\OnSever.cpp" />
+    <ClCompile Include="Server\PartySever.cpp" />
+    <ClCompile Include="Server\svrEventSpawn.cpp" />
+    <ClCompile Include="Server\Svr_Damge.cpp" />
+    <ClCompile Include="Settings\Settings.cpp" />
+    <ClCompile Include="Settings\UI.cpp" />
+    <ClCompile Include="ShowDamage.cpp" />
+    <ClCompile Include="sinbaram\AssaEffect.cpp" />
+    <ClCompile Include="sinbaram\AssaParticle7.cpp" />
+    <ClCompile Include="sinbaram\AssaTestParticle.cpp" />
+    <ClCompile Include="sinbaram\AssaUtil.cpp" />
+    <ClCompile Include="sinbaram\HaPremiumItem.cpp" />
+    <ClCompile Include="sinbaram\HaQuest.cpp" />
+    <ClCompile Include="sinbaram\sin3D.cpp" />
+    <ClCompile Include="sinbaram\sinAssaParticle.cpp" />
+    <ClCompile Include="sinbaram\sinAssaSkillEffect.cpp" />
+    <ClCompile Include="sinbaram\sinCharStatus.cpp" />
+    <ClCompile Include="sinbaram\sinEffect.cpp" />
+    <ClCompile Include="sinbaram\sinEffect2.cpp" />
+    <ClCompile Include="sinbaram\sinEvent.cpp" />
+    <ClCompile Include="sinbaram\sinHelp.cpp" />
+    <ClCompile Include="sinbaram\sinHelpPet.cpp" />
+    <ClCompile Include="sinbaram\sinInterFace.cpp" />
+    <ClCompile Include="sinbaram\sinInvenTory.cpp" />
+    <ClCompile Include="sinbaram\sinItem.cpp" />
+    <ClCompile Include="sinbaram\sinMain.cpp" />
+    <ClCompile Include="sinbaram\sinMessageBox.cpp" />
+    <ClCompile Include="sinbaram\sinMsg.cpp" />
+    <ClCompile Include="sinbaram\sinParkPcBangPet.cpp" />
+    <ClCompile Include="sinbaram\sinParticle.cpp" />
+    <ClCompile Include="sinbaram\sinPetMessage.cpp" />
+    <ClCompile Include="sinbaram\sinPublicEffect.cpp" />
+    <ClCompile Include="sinbaram\sinQuest.cpp" />
+    <ClCompile Include="sinbaram\sinShop.cpp" />
+    <ClCompile Include="sinbaram\sinSkill.cpp" />
+    <ClCompile Include="sinbaram\sinSkillEffect.cpp" />
+    <ClCompile Include="sinbaram\sinSkill_Info.cpp" />
+    <ClCompile Include="sinbaram\sinSOD2.cpp" />
+    <ClCompile Include="sinbaram\sinSubMain.cpp" />
+    <ClCompile Include="sinbaram\sinTrade.cpp" />
+    <ClCompile Include="sinbaram\sinUtil.cpp" />
+    <ClCompile Include="sinbaram\sinWarpGate.cpp" />
+    <ClCompile Include="sinbaram\SkillFunction\Morayion.cpp" />
+    <ClCompile Include="sinbaram\SkillFunction\Tempskron.cpp" />
+    <ClCompile Include="sinbaram\YameEffect.cpp" />
+    <ClCompile Include="sinHaQuest.cpp" />
+    <ClCompile Include="SkillSub.cpp" />
+    <ClCompile Include="smLib3d\smDsx.cpp" />
+    <ClCompile Include="smLib3d\smgeosub.cpp" />
+    <ClCompile Include="smLib3d\smJpeg.cpp" />
+    <ClCompile Include="smLib3d\smMap3d.cpp" />
+    <ClCompile Include="smLib3d\smmatrix.cpp" />
+    <ClCompile Include="smLib3d\smObj3d.cpp" />
+    <ClCompile Include="smLib3d\smRead3d.cpp" />
+    <ClCompile Include="smLib3d\smRend3d.cpp" />
+    <ClCompile Include="smLib3d\smSin.cpp" />
+    <ClCompile Include="smLib3d\smStage3d.cpp" />
+    <ClCompile Include="smLib3d\smStgObj.cpp" />
+    <ClCompile Include="smLib3d\smTexture.cpp" />
+    <ClCompile Include="smReg.cpp" />
+    <ClCompile Include="Sound\Dxwav.cpp" />
+    <ClCompile Include="Sound\Wave.cpp" />
+    <ClCompile Include="STRCLASS.CPP" />
+    <ClCompile Include="TextMessage.cpp" />
+    <ClCompile Include="timer.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\BMPsmooth.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_chatlist.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_chip.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_CJoin.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_Cmake.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_CViewClanInfo.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_deletecha.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_isclanmember.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_Notice.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_nouser.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_report.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_Updatecldata.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\cE_user.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\clan_Enti.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\GuideHelp.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\Help.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\tjclan.cpp" />
+    <ClCompile Include="TJBOY\clanmenu\tjScroll.cpp" />
+    <ClCompile Include="TJBOY\isaocheck\auth.cpp" />
+    <ClCompile Include="TJBOY\isaocheck\isaocheck.cpp" />
+    <ClCompile Include="TJBOY\park\MicVolume.cpp" />
+    <ClCompile Include="TJBOY\park\ParkDXPlayer.cpp" />
+    <ClCompile Include="TJBOY\Ygy\memmap\memmap.cpp" />
+    <ClCompile Include="TJBOY\Ygy\Packet\Packet.cpp" />
+    <ClCompile Include="TJBOY\Ygy\Process\Process.cpp" />
+    <ClCompile Include="TJBOY\Ygy\Util.cpp" />
+    <ClCompile Include="WinInt\WavIntHttp.cpp" />
+    <ClCompile Include="WinInt\WinIntThread.cpp" />
+    <ClCompile Include="Winmain.cpp" />
+    <ClCompile Include="cSettingsWindow.cpp">
+      <Filter>Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UIWindow.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIList.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIListItem.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UITitle.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIImage.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIButton.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIText.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UICheckbox.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIHorizontalScroll.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIVerticalScroll.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UIInput.cpp">
+      <Filter>Settings\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CLootHandler.cpp" />
+    <ClCompile Include="CoinShop_T.cpp" />
+    <ClCompile Include="cTarget.cpp" />
+    <ClCompile Include="WarMode.cpp" />
+    <ClCompile Include="Rank.cpp" />
+    <ClCompile Include="TCore.cpp" />
+    <ClCompile Include="sinbaram\sinSkinChange.cpp" />
+    <ClCompile Include="Ranking.cpp" />
+    <ClCompile Include="cMixGuide.cpp" />
+    <ClCompile Include="Alerta.cpp" />
+    <ClCompile Include="cSorteio.cpp" />
+    <ClCompile Include="BattleEvents\CBattleEventsWindow.cpp" />
+    <ClCompile Include="BattleEvents\CHellsGateHandler.cpp" />
+    <ClCompile Include="LoteriaCoins.cpp" />
+    <ClCompile Include="cDistribuidorWindow.cpp" />
+    <ClCompile Include="cBattleArenaHandler.cpp" />
+    <ClCompile Include="Keyboard\Keyboard.cpp" />
+    <ClCompile Include="Mouse\Mouse.cpp" />
+    <ClCompile Include="NewEngine\Components\UIAnimation.cpp" />
+    <ClCompile Include="NewEngine\Components\UIBitmapFont.cpp" />
+    <ClCompile Include="NewEngine\Components\UIButtonDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIChargeBar.cpp" />
+    <ClCompile Include="NewEngine\Components\UICheckBox.cpp" />
+    <ClCompile Include="NewEngine\Components\UIComboBox.cpp" />
+    <ClCompile Include="NewEngine\Components\UICounter.cpp" />
+    <ClCompile Include="NewEngine\Components\UIDropdownMenuDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIElementDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIEventDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIFontDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIGroup.cpp" />
+    <ClCompile Include="NewEngine\Components\UIImageBox.cpp" />
+    <ClCompile Include="NewEngine\Components\UIImageDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIImageLoaderDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIImageRenderDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIInputField.cpp" />
+    <ClCompile Include="NewEngine\Components\UILine.cpp" />
+    <ClCompile Include="NewEngine\Components\UIListDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UIMessageBallon.cpp" />
+    <ClCompile Include="NewEngine\Components\UIScrollDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UITextDX9.cpp" />
+    <ClCompile Include="NewEngine\Components\UITextWindow.cpp" />
+    <ClCompile Include="NewEngine\Components\UITooltip.cpp" />
+    <ClCompile Include="NewEngine\Components\UIWindowDX9.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXColor.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXDepthStencilBuffer.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXEffect.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXEffectFactory.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXFont.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXGlow.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXGraphicEngine.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXGraphicsDevice.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXIndexBuffer.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXLens.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXLogger.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXMaterial.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXMesh.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXMeshPart.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXModel.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXRenderer.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXRenderTarget.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXSelectGlow.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXSprite.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXSpriteFactory.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXTerrain.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXTexture.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXTextureFactory.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXVertexBuffer.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXVertexDeclaration.cpp" />
+    <ClCompile Include="NewEngine\DirectX\DXViewport.cpp" />
+    <ClCompile Include="Utils\CMutex.cpp" />
+    <ClCompile Include="Utils\debug.cpp" />
+    <ClCompile Include="Utils\FileBin.cpp" />
+    <ClCompile Include="Utils\FileReader.cpp" />
+    <ClCompile Include="Utils\Geometry.cpp" />
+    <ClCompile Include="Utils\String.cpp" />
+    <ClCompile Include="Utils\X3DEasings.cpp" />
+    <ClCompile Include="Utils\_common.cpp" />
+    <ClCompile Include="Utils\_Timer.cpp" />
+    <ClCompile Include="GameSocket\smwsock.cpp" />
+    <ClCompile Include="GameSocket\socket.cpp" />
+    <ClCompile Include="GameSocket\SocketGame.cpp" />
+    <ClCompile Include="cSkinChanger.cpp" />
+    <ClCompile Include="cPostBoxWindow.cpp" />
+    <ClCompile Include="UIItemFrame.cpp" />
+    <ClCompile Include="cChangeClass.cpp" />
+    <ClCompile Include="cChangeNick.cpp" />
+    <ClCompile Include="JOBS.cpp" />
+    <ClCompile Include="CRelicWindow.cpp" />
+    <ClCompile Include="CKillHandler.cpp" />
+    <ClCompile Include="CManufactureWindow.cpp" />
+    <ClCompile Include="CoinShop_Diamond.cpp" />
+    <ClCompile Include="CRollWindow.cpp" />
+    <ClCompile Include="cRemoveSkinsWindow.cpp" />
+    <ClCompile Include="cChangeItem.cpp" />
+    <ClCompile Include="cReviewSkinWindow.cpp" />
+    <ClCompile Include="UIDropdown.cpp" />
+    <ClCompile Include="cBossTarget.cpp" />
+    <ClCompile Include="Roulette.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\framework\File\File.h" />
+    <ClInclude Include="..\..\framework\Log\Log.h" />
+    <ClInclude Include="..\..\framework\MD5\MD5.h" />
+    <ClInclude Include="..\..\framework\MD5\MD5Wrapper.h" />
+    <ClInclude Include="..\..\Shared\global_def.h" />
+    <ClInclude Include="..\..\Shared\items.h" />
+    <ClInclude Include="..\..\Shared\LevelTable.h" />
+    <ClInclude Include="..\..\Shared\skills.h" />
+    <ClInclude Include="..\..\Shared\smPacket.h" />
+    <ClInclude Include="ActionGame.h" />
+    <ClInclude Include="AntiCheat\AntiCheat.h" />
+    <ClInclude Include="AreaServer.h" />
+    <ClInclude Include="avictrl.h" />
+    <ClInclude Include="BellatraFontEffect.h" />
+    <ClInclude Include="CAutoCamera.h" />
+    <ClInclude Include="character.h" />
+    <ClInclude Include="checkname.h" />
+    <ClInclude Include="cHellsGate.h" />
+    <ClInclude Include="CoinShop.h" />
+    <ClInclude Include="ConfirmationBox\ConfirmationBox.h" />
+    <ClInclude Include="cPartyWindow.h" />
+    <ClInclude Include="cQuestWindow.h" />
+    <ClInclude Include="cracker.h" />
+    <ClInclude Include="cRestaureWindow.h" />
+    <ClInclude Include="CurseFilter.h" />
+    <ClInclude Include="damage.h" />
+    <ClInclude Include="drawsub.h" />
+    <ClInclude Include="Dump\WinDump.h" />
+    <ClInclude Include="effectsnd.h" />
+    <ClInclude Include="field.h" />
+    <ClInclude Include="fileread.h" />
+    <ClInclude Include="FontImage.h" />
+    <ClInclude Include="Font\Font.h" />
+    <ClInclude Include="Font\newFont.h" />
+    <ClInclude Include="FullZoomMap.h" />
+    <ClInclude Include="HoBaram\AssaParticle.h" />
+    <ClInclude Include="HoBaram\HoAnimData.h" />
+    <ClInclude Include="HoBaram\hoAssaParticleEffect.h" />
+    <ClInclude Include="HoBaram\HoEffect.h" />
+    <ClInclude Include="HoBaram\HoLinkHeader.h" />
+    <ClInclude Include="HoBaram\HoLogic.h" />
+    <ClInclude Include="HoBaram\HoLogin.h" />
+    <ClInclude Include="HoBaram\HoMinMax.h" />
+    <ClInclude Include="HoBaram\HoNewParticle.h" />
+    <ClInclude Include="HoBaram\HoNewParticleLinkHeader.h" />
+    <ClInclude Include="HoBaram\HoNewParticleMgr.h" />
+    <ClInclude Include="HoBaram\HoOpening.h" />
+    <ClInclude Include="HoBaram\HoParticle.h" />
+    <ClInclude Include="HoBaram\HoParty.h" />
+    <ClInclude Include="HoBaram\HoPhysics.h" />
+    <ClInclude Include="HoBaram\HoSky.h" />
+    <ClInclude Include="HoBaram\HoTextFile.h" />
+    <ClInclude Include="HoBaram\LowLevelPetSystem.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectController.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectEvent.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectMain.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectManager.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectModel.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectResMgr.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectUtil.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoEffectView.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoNewEffectFunction.h" />
+    <ClInclude Include="HoBaram\NewEffect\HoNewEffectHeader.h" />
+    <ClInclude Include="HoBaram\NewEffect\math\bSphere3.h" />
+    <ClInclude Include="HoBaram\NewEffect\math\COLOR3.H" />
+    <ClInclude Include="HoBaram\NewEffect\math\color4.h" />
+    <ClInclude Include="HoBaram\NewEffect\math\lineSeg3.h" />
+    <ClInclude Include="HoBaram\NewEffect\math\mathGlobal.h" />
+    <ClInclude Include="HoBaram\NewEffect\math\MATRIX4.H" />
+    <ClInclude Include="HoBaram\NewEffect\math\point3.h" />
+    <ClInclude Include="HoBaram\NewEffect\math\POINT4.H" />
+    <ClInclude Include="HoBaram\NewEffect\Script\lua\lauxlib.h" />
+    <ClInclude Include="HoBaram\NewEffect\Script\lua\lua.h" />
+    <ClInclude Include="HoBaram\NewEffect\Script\lua\lualib.h" />
+    <ClInclude Include="HoBaram\NewEffect\Script\PiScript.h" />
+    <ClInclude Include="HoBaram\NewEffect\Script\PiScriptLuaCommand.h" />
+    <ClInclude Include="HoBaram\ParkFireCrackerTable.h" />
+    <ClInclude Include="HoBaram\PCBangPetSystem.h" />
+    <ClInclude Include="Hook\Hook.h" />
+    <ClInclude Include="Hook\vtablehook.h" />
+    <ClInclude Include="Ime.h" />
+    <ClInclude Include="ItemForm.h" />
+    <ClInclude Include="ItemForm2.h" />
+    <ClInclude Include="Language\Brazil\b_clanText.h" />
+    <ClInclude Include="Language\Brazil\b_font.h" />
+    <ClInclude Include="Language\Brazil\b_HoTextFile.h" />
+    <ClInclude Include="Language\Brazil\b_JobCode.h" />
+    <ClInclude Include="Language\Brazil\b_PartyMsg.h" />
+    <ClInclude Include="Language\Brazil\b_QuestMsg.h" />
+    <ClInclude Include="Language\Brazil\b_ServerMsg.h" />
+    <ClInclude Include="Language\Brazil\b_Set_EventSpawn.h" />
+    <ClInclude Include="Language\Brazil\b_sinMsg.h" />
+    <ClInclude Include="Language\Brazil\b_sinSkill_Info.h" />
+    <ClInclude Include="Language\Brazil\b_TalkText.h" />
+    <ClInclude Include="Language\Brazil\b_TextMessage.h" />
+    <ClInclude Include="Language\Brazil\b_VolText.h" />
+    <ClInclude Include="Language\jts.h" />
+    <ClInclude Include="Language\language.h" />
+    <ClInclude Include="Login\Login.h" />
+    <ClInclude Include="makeshadow.h" />
+    <ClInclude Include="netplay.h" />
+    <ClInclude Include="NetType.h" />
+    <ClInclude Include="Park\HoMessageBox.h" />
+    <ClInclude Include="particle.h" />
+    <ClInclude Include="pbackground.h" />
+    <ClInclude Include="playmain.h" />
+    <ClInclude Include="playmodel.h" />
+    <ClInclude Include="playsub.h" />
+    <ClInclude Include="PvP\Score.h" />
+    <ClInclude Include="record.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Resources\resource.h" />
+    <ClInclude Include="Security\Security.h" />
+    <ClInclude Include="Server\AutoDropItem.h" />
+    <ClInclude Include="Server\BlessCastle.h" />
+    <ClInclude Include="Server\ClientFuncPos.h" />
+    <ClInclude Include="Server\DllServer.h" />
+    <ClInclude Include="Server\E_serverlog.h" />
+    <ClInclude Include="Server\onserver.h" />
+    <ClInclude Include="Server\PartyMsg.h" />
+    <ClInclude Include="Server\ServerMsg.h" />
+    <ClInclude Include="Server\Set_EventSpawn.h" />
+    <ClInclude Include="Server\svrEventGame.h" />
+    <ClInclude Include="Server\svrEventSpawn.h" />
+    <ClInclude Include="Server\svrHaQuest.h" />
+    <ClInclude Include="Server\svr_Damage.h" />
+    <ClInclude Include="Settings\Settings.h" />
+    <ClInclude Include="Settings\UI.h" />
+    <ClInclude Include="ShowDamage.h" />
+    <ClInclude Include="sinbaram\amstream.h" />
+    <ClInclude Include="sinbaram\AssaEffect.h" />
+    <ClInclude Include="sinbaram\AssaParticle7.h" />
+    <ClInclude Include="sinbaram\AssaTestParticle.h" />
+    <ClInclude Include="sinbaram\AssaUtil.h" />
+    <ClInclude Include="sinbaram\HaPremiumItem.h" />
+    <ClInclude Include="sinbaram\HaQuest.h" />
+    <ClInclude Include="sinbaram\HaQuestBoard.h" />
+    <ClInclude Include="sinbaram\sin3D.h" />
+    <ClInclude Include="sinbaram\sinAssaParticle.h" />
+    <ClInclude Include="sinbaram\sinAssaSkillEffect.h" />
+    <ClInclude Include="sinbaram\sinCharStatus.h" />
+    <ClInclude Include="sinbaram\sinCraftItem_Server.h" />
+    <ClInclude Include="sinbaram\sinEffect.h" />
+    <ClInclude Include="sinbaram\sinEffect2.h" />
+    <ClInclude Include="sinbaram\sinEvent.h" />
+    <ClInclude Include="sinbaram\sinHelp.h" />
+    <ClInclude Include="sinbaram\sinHelpPet.h" />
+    <ClInclude Include="sinbaram\sinInterFace.h" />
+    <ClInclude Include="sinbaram\sinInvenTory.h" />
+    <ClInclude Include="sinbaram\sinItem.h" />
+    <ClInclude Include="sinbaram\sinLinkHeader.h" />
+    <ClInclude Include="sinbaram\sinMain.h" />
+    <ClInclude Include="sinbaram\sinMakeItem.h" />
+    <ClInclude Include="sinbaram\sinMessageBox.h" />
+    <ClInclude Include="sinbaram\sinMonster.h" />
+    <ClInclude Include="sinbaram\sinMsg.h" />
+    <ClInclude Include="sinbaram\sinParkPcBangPet.h" />
+    <ClInclude Include="sinbaram\sinParticle.h" />
+    <ClInclude Include="sinbaram\sinPetMessage.h" />
+    <ClInclude Include="sinbaram\sinPublicEffect.h" />
+    <ClInclude Include="sinbaram\sinQuest.h" />
+    <ClInclude Include="sinbaram\sinShop.h" />
+    <ClInclude Include="sinbaram\sinSkill.h" />
+    <ClInclude Include="sinbaram\sinSkillEffect.h" />
+    <ClInclude Include="sinbaram\sinSkill_Info.h" />
+    <ClInclude Include="sinbaram\sinSOD2.h" />
+    <ClInclude Include="sinbaram\sinSubMain.h" />
+    <ClInclude Include="sinbaram\sinTable.h" />
+    <ClInclude Include="sinbaram\sinTrade.h" />
+    <ClInclude Include="sinbaram\sinUtil.h" />
+    <ClInclude Include="sinbaram\sinWarpGate.h" />
+    <ClInclude Include="sinbaram\sinWingItem.h" />
+    <ClInclude Include="sinbaram\SkillFunction\Morayion.h" />
+    <ClInclude Include="sinbaram\SkillFunction\Tempskron.h" />
+    <ClInclude Include="sinbaram\YameEffect.h" />
+    <ClInclude Include="sinbaram\sinCraftItem_Client.h" />
+    <ClInclude Include="sinHaQuest.h" />
+    <ClInclude Include="SkillSub.h" />
+    <ClInclude Include="smLib3d\smd3d.h" />
+    <ClInclude Include="smLib3d\smDsx.h" />
+    <ClInclude Include="smLib3d\smGeosub.h" />
+    <ClInclude Include="smLib3d\smJpeg.h" />
+    <ClInclude Include="smLib3d\smMap3d.h" />
+    <ClInclude Include="smLib3d\smmatrix.h" />
+    <ClInclude Include="smLib3d\smObj3d.h" />
+    <ClInclude Include="smLib3d\smRead3d.h" />
+    <ClInclude Include="smLib3d\smrend3d.h" />
+    <ClInclude Include="smLib3d\smSin.h" />
+    <ClInclude Include="smLib3d\smStage3d.h" />
+    <ClInclude Include="smLib3d\smStgObj.h" />
+    <ClInclude Include="smLib3d\smTexture.h" />
+    <ClInclude Include="smLib3d\smType.h" />
+    <ClInclude Include="smreg.h" />
+    <ClInclude Include="Sound\Dxwav.h" />
+    <ClInclude Include="Sound\SHELL.H" />
+    <ClInclude Include="Sound\STREAM.H" />
+    <ClInclude Include="Sound\Wave.h" />
+    <ClInclude Include="STRCLASS.H" />
+    <ClInclude Include="TextMessage.h" />
+    <ClInclude Include="timer.h" />
+    <ClInclude Include="TJBOY\clanmenu\BMPsmooth.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_chatlist.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_chip.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_CJoin.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_Cmake.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_CViewClanInfo.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_deletecha.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_isclanmember.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_Notice.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_nouser.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_report.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_Updatecldata.h" />
+    <ClInclude Include="TJBOY\clanmenu\cE_user.h" />
+    <ClInclude Include="TJBOY\clanmenu\clan_Enti.h" />
+    <ClInclude Include="TJBOY\clanmenu\GuideHelp.h" />
+    <ClInclude Include="TJBOY\clanmenu\Help.h" />
+    <ClInclude Include="TJBOY\clanmenu\tjclan.h" />
+    <ClInclude Include="TJBOY\clanmenu\tjclanDEF.h" />
+    <ClInclude Include="TJBOY\clanmenu\tjScroll.h" />
+    <ClInclude Include="TJBOY\isaocheck\auth.h" />
+    <ClInclude Include="TJBOY\isaocheck\isaocheck.h" />
+    <ClInclude Include="TJBOY\park\MicVolume.h" />
+    <ClInclude Include="TJBOY\park\ParkDXPlayer.h" />
+    <ClInclude Include="TJBOY\Ygy\memmap\memmap.h" />
+    <ClInclude Include="TJBOY\Ygy\Packet\Packet.h" />
+    <ClInclude Include="TJBOY\Ygy\Packet\PacketStruct.h" />
+    <ClInclude Include="TJBOY\Ygy\Process\Process.h" />
+    <ClInclude Include="TJBOY\Ygy\Util.h" />
+    <ClInclude Include="TJBOY\Ygy\YgyHeader.h" />
+    <ClInclude Include="WinInt\RingBuff.h" />
+    <ClInclude Include="WinInt\WavIntHttp.h" />
+    <ClInclude Include="WinInt\WinIntThread.h" />
+    <ClInclude Include="WinInt\ZipLib.h" />
+    <ClInclude Include="cSettingsWindow.h">
+      <Filter>Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="UIWindow.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UILinker.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIElement.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIList.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIListItem.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UITitle.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIImage.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIButton.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIText.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UICheckbox.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIHorizontalScroll.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIVerticalScroll.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UIInput.h">
+      <Filter>Settings\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Shared\b_sinCraftItem.h" />
+    <ClInclude Include="CoinShop_T.h" />
+    <ClInclude Include="cTarget.h" />
+    <ClInclude Include="WarMode.h" />
+    <ClInclude Include="Rank.h" />
+    <ClInclude Include="TCore.h" />
+    <ClInclude Include="sinbaram\sinSkinChange.h" />
+    <ClInclude Include="Ranking.h" />
+    <ClInclude Include="cMixGuide.h" />
+    <ClInclude Include="Alerta.h" />
+    <ClInclude Include="cSorteio.h" />
+    <ClInclude Include="BattleEvents\CBattleEventsWindow.h" />
+    <ClInclude Include="BattleEvents\CHellsGateHandler.h" />
+    <ClInclude Include="LoteriaCoins.h" />
+    <ClInclude Include="sinbaram\sinSkill_InfoIni.h" />
+    <ClInclude Include="cDistribuidorWindow.h" />
+    <ClInclude Include="cBattleArenaHandler.h" />
+    <ClInclude Include="def.h" />
+    <ClInclude Include="Keyboard\Keyboard.h" />
+    <ClInclude Include="Mouse\Mouse.h" />
+    <ClInclude Include="NewEngine\Components\UIAnimation.h" />
+    <ClInclude Include="NewEngine\Components\UIBitmapFont.h" />
+    <ClInclude Include="NewEngine\Components\UIButtonDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIChargeBar.h" />
+    <ClInclude Include="NewEngine\Components\UICheckBox.h" />
+    <ClInclude Include="NewEngine\Components\UIColorDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIComboBox.h" />
+    <ClInclude Include="NewEngine\Components\UICounter.h" />
+    <ClInclude Include="NewEngine\Components\UIDropdownMenuDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIElementDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIEventDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIFontDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIGroup.h" />
+    <ClInclude Include="NewEngine\Components\UIImageBox.h" />
+    <ClInclude Include="NewEngine\Components\UIImageDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIImageLoaderDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIImageRenderDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIInputField.h" />
+    <ClInclude Include="NewEngine\Components\UILine.h" />
+    <ClInclude Include="NewEngine\Components\UIListDX9.h" />
+    <ClInclude Include="NewEngine\Components\UIMessageBallon.h" />
+    <ClInclude Include="NewEngine\Components\UIScrollDX9.h" />
+    <ClInclude Include="NewEngine\Components\UITextDX9.h" />
+    <ClInclude Include="NewEngine\Components\UITextWindow.h" />
+    <ClInclude Include="NewEngine\Components\UITooltip.h" />
+    <ClInclude Include="NewEngine\Components\UIWindowDX9.h" />
+    <ClInclude Include="NewEngine\DirectX\DX.h" />
+    <ClInclude Include="NewEngine\DirectX\DXColor.h" />
+    <ClInclude Include="NewEngine\DirectX\DXDepthStencilBuffer.h" />
+    <ClInclude Include="NewEngine\DirectX\DXEffect.h" />
+    <ClInclude Include="NewEngine\DirectX\DXEffectFactory.h" />
+    <ClInclude Include="NewEngine\DirectX\DXFont.h" />
+    <ClInclude Include="NewEngine\DirectX\DXGlow.h" />
+    <ClInclude Include="NewEngine\DirectX\DXGraphicEngine.h" />
+    <ClInclude Include="NewEngine\DirectX\DXGraphicsDevice.h" />
+    <ClInclude Include="NewEngine\DirectX\DXIndexBuffer.h" />
+    <ClInclude Include="NewEngine\DirectX\DXLens.h" />
+    <ClInclude Include="NewEngine\DirectX\DXLogger.h" />
+    <ClInclude Include="NewEngine\DirectX\DXMaterial.h" />
+    <ClInclude Include="NewEngine\DirectX\DXMesh.h" />
+    <ClInclude Include="NewEngine\DirectX\DXMeshPart.h" />
+    <ClInclude Include="NewEngine\DirectX\DXModel.h" />
+    <ClInclude Include="NewEngine\DirectX\DXRenderer.h" />
+    <ClInclude Include="NewEngine\DirectX\DXRenderTarget.h" />
+    <ClInclude Include="NewEngine\DirectX\DXSelectGlow.h" />
+    <ClInclude Include="NewEngine\DirectX\DXSprite.h" />
+    <ClInclude Include="NewEngine\DirectX\DXSpriteFactory.h" />
+    <ClInclude Include="NewEngine\DirectX\DXTerrain.h" />
+    <ClInclude Include="NewEngine\DirectX\DXTexture.h" />
+    <ClInclude Include="NewEngine\DirectX\DXTextureFactory.h" />
+    <ClInclude Include="NewEngine\DirectX\DXVertexBuffer.h" />
+    <ClInclude Include="NewEngine\DirectX\DXVertexDeclaration.h" />
+    <ClInclude Include="NewEngine\DirectX\DXViewport.h" />
+    <ClInclude Include="structs\CursorData.h" />
+    <ClInclude Include="Utils\CMutex.h" />
+    <ClInclude Include="Utils\debug.h" />
+    <ClInclude Include="Utils\EXEVertex.h" />
+    <ClInclude Include="Utils\FileBin.h" />
+    <ClInclude Include="Utils\FileReader.h" />
+    <ClInclude Include="Utils\Geometry.h" />
+    <ClInclude Include="Utils\Macros.h" />
+    <ClInclude Include="Utils\String.h" />
+    <ClInclude Include="Utils\X3DAABB.h" />
+    <ClInclude Include="Utils\X3DEasings.h" />
+    <ClInclude Include="Utils\X3DFrustum.h" />
+    <ClInclude Include="Utils\X3DMatrix4.h" />
+    <ClInclude Include="Utils\X3DQuad.h" />
+    <ClInclude Include="Utils\X3DQuaternion.h" />
+    <ClInclude Include="Utils\X3DSphere.h" />
+    <ClInclude Include="Utils\X3DVector2.h" />
+    <ClInclude Include="Utils\X3DVector3.h" />
+    <ClInclude Include="Utils\X3DVector4.h" />
+    <ClInclude Include="Utils\_common.h" />
+    <ClInclude Include="Utils\_Timer.h" />
+    <ClInclude Include="GameSocket\smwsock.h" />
+    <ClInclude Include="GameSocket\socket.h" />
+    <ClInclude Include="GameSocket\SocketGame.h" />
+    <ClInclude Include="cSkinChanger.h" />
+    <ClInclude Include="cPostBoxWindow.h" />
+    <ClInclude Include="UIItemFrame.h" />
+    <ClInclude Include="cChangeClass.h" />
+    <ClInclude Include="cChangeNick.h" />
+    <ClInclude Include="JOBS.h" />
+    <ClInclude Include="CRelicWindow.h" />
+    <ClInclude Include="CKillHandler.h" />
+    <ClInclude Include="CManufactureWindow.h" />
+    <ClInclude Include="CoinShop_Diamond.h" />
+    <ClInclude Include="CRollWindow.h" />
+    <ClInclude Include="cRemoveSkinsWindow.h" />
+    <ClInclude Include="cChangeItem.h" />
+    <ClInclude Include="cReviewSkinWindow.h" />
+    <ClInclude Include="UIDropdown.h" />
+    <ClInclude Include="cBossTarget.h" />
+    <ClInclude Include="Roulette.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resources\Script1.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\icon1.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Settings">
+      <UniqueIdentifier>{42d077ac-16fc-4394-a287-570e38d9dfd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Settings\UI">
+      <UniqueIdentifier>{5da60503-fa66-44be-b2a3-3749450c3256}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CLootHandler.h" />
+    <None Include="cpp.hint" />
+  </ItemGroup>
+</Project>
